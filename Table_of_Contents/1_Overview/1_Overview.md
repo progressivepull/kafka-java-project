@@ -25,4 +25,4 @@ The examples assume that Kafka is running on the same Debian machine and is reac
 
 > **Important:** The Kafka broker must be running before you start either Java application. The address `localhost:9092` must match the broker's configured listener.
 
-# [README](./../../READMD.md)
+# [README](./../../README.md)
