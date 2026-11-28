@@ -2,26 +2,7 @@
 
 A Kafka producer writes records to a topic. Kafka stores those records in topic partitions. A consumer reads records from the topic.
 
-```text
-+----------------------+          +-----------------------------+
-| Java Producer        |          | Kafka Broker                |
-|                      |          |                             |
-| KafkaProducer API    | -------> | Topic: demo_java            |
-|                      |          |                             |
-| Sends key/value      |          |  Partition 0                |
-| records               |          |  Partition 1                |
-+----------------------+          |  Partition 2                |
-                                  +--------------+--------------+
-                                                 |
-                                                 v
-                                  +-----------------------------+
-                                  | Java Consumer               |
-                                  |                             |
-                                  | KafkaConsumer API           |
-                                  | poll()                      |
-                                  | Processes records           |
-                                  +-----------------------------+
-```
+<img src="2_How_Kafka_Messaging_Works_media/media/image1.png" style="width:4.5in;height:4.0in" />
 
 ### Important Kafka terms
 
