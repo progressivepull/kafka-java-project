@@ -29,3 +29,5 @@ For real deployments, configure appropriate authentication and encryption, such 
 - Monitor broker health, disk usage, under-replicated partitions, and consumer lag.
 - Define retention and cleanup policies for each topic.
 - Keep Kafka client and broker versions compatible according to the Kafka documentation.
+
+# [README](./../../README.md)

@@ -38,3 +38,6 @@ sudo find / -type f -name "*.jar" 2>/dev/null
 A JAR is a Java archive. It may contain compiled classes, libraries, or an application.
 
 > Searching the entire filesystem can take time and may return many results. When possible, search likely directories such as `~/GitHub`, `/usr/share/java`, or your Kafka installation directory first.
+
+
+# [README](./../../README.md)

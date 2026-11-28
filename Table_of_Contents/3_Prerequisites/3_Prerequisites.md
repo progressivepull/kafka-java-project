@@ -57,3 +57,5 @@ ss -ltn | grep 9092
 ```
 
 This checks the local listening socket; it does not by itself prove that Kafka is healthy or that the advertised listener is reachable.
+
+# [README](./../../README.md)

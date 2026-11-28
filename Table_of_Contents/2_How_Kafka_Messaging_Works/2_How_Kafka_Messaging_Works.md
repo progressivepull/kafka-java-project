@@ -46,3 +46,5 @@ A topic can have multiple partitions. Kafka assigns each record to one partition
 Offsets are **partition-specific**, not global topic-wide numbers. For example, Partition 0 and Partition 1 can both contain a record with offset `0`.
 
 Records with the same key are normally routed to the same partition when the default key-based partitioning behavior is used. The example producer uses keys such as `key-1` and `key-2`.
+
+# [README](./../../README.md)

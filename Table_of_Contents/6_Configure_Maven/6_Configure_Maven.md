@@ -56,3 +56,5 @@ Create `pom.xml` in the project root:
 - `exec-maven-plugin`: lets you run a Java main class with `mvn exec:java`.
 
 Maven downloads the Kafka client and its required dependencies from the configured Maven repositories.
+
+# [README](./../../README.md)

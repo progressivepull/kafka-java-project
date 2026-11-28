@@ -31,3 +31,5 @@ kafka-topics.sh --bootstrap-server localhost:9092 --list
 Kafka can distribute records across the topic's three partitions. A partition is also the unit of parallelism for a consumer group: within one consumer group, a partition is assigned to at most one consumer at a time.
 
 A replication factor of `1` means each partition has one replica. This is suitable for a local learning environment, but it does not provide replica redundancy.
+
+# [README](./../../README.md)

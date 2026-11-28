@@ -14,3 +14,5 @@
 | Describe topic | `kafka-topics.sh --bootstrap-server localhost:9092 --describe --topic demo_java` |
 | Read topic from beginning | `kafka-console-consumer.sh --bootstrap-server localhost:9092 --topic demo_java --from-beginning` |
 | Stop an application | `Ctrl+C` |
+
+# [README](./../../README.md)

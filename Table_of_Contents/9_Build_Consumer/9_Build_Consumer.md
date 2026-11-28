@@ -120,3 +120,5 @@ This asks Kafka for available records and allows the consumer to participate in 
 A consumer group tracks its reading progress with committed offsets. The `earliest` setting does **not** force the consumer to replay all records every time it starts. It applies when the group does not have a valid committed offset for a partition.
 
 The example runs continuously. Press `Ctrl+C` to stop it.
+
+# [README](./../../README.md)

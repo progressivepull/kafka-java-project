@@ -86,3 +86,5 @@ mvn -version
 ```
 
 `JAVA_HOME` should be the JDK installation directory, not the path to the `java` binary.
+
+# [README](./../../README.md)
