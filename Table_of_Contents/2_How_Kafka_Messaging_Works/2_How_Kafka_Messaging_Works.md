@@ -2,7 +2,6 @@
 
 A Kafka producer writes records to a topic. Kafka stores those records in topic partitions. A consumer reads records from the topic.
 
-<img src="2_How_Kafka_Messaging_Works_media/media/image1.jpg" style="width:6.0in;height:5.0in" />
 
 ### Important Kafka terms
 
